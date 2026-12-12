@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mn-operating-system"
+version = "0.1.0"
+description = "Universal collective intelligence and project operating system"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+mn = "mn.cli:main"
+
+[tool.setuptools.package-data]
+mn = ["templates/*.md", "templates/*.json"]
+
+[tool.setuptools]
+packages = ["mn"]

@@ -1,0 +1,13 @@
+{
+  "mn_version": "0.1.0",
+  "project_name": "",
+  "project_description": "",
+  "project_root": ".",
+  "knowledge_scope": "project",
+  "created_at": "",
+  "settings": {
+    "require_task_evidence": true,
+    "default_task_lease_hours": 24,
+    "allow_global_knowledge_promotion": false
+  }
+}
